@@ -13,7 +13,7 @@ cursor = conn.cursor()
 
 # emp_id = int(input("Enter ID: "))
 # emp_name = input("Enter name: ")
-# dep = input("Enter Department: ")
+# dep = input("Enter Department: ") 
 # exp = int(input("Enter exp: "))
 # salary = int(input("Enter salary: "))
 # city = input("Enter city: ")
