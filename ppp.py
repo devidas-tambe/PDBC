@@ -4,7 +4,7 @@ from mysql import connector
 conn = connector.connect(
     user="root",
     password="root",
-    host="localhost",
+    host="localhost", 
     port=3306, 
     database="company_db"
 )
