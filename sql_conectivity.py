@@ -2,7 +2,7 @@
 from mysql import connector
 
 try:
-    conn = connector.connect(
+    conn = connector.connect( 
         user="root",
         password="root",
         host="localhost",
