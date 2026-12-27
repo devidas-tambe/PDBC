@@ -1,6 +1,6 @@
 
 from mysql import connector
-
+ 
 try:
     conn = connector.connect( 
         user="root",
