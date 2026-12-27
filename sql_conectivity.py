@@ -5,7 +5,7 @@ try:
     conn = connector.connect( 
         user="root",
         password="root",
-        host="localhost",
+        host="localhost", 
         port=3306
     )
 
